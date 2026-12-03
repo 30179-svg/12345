@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | ธนัช อุ่นทินกร</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{bg:'#1a1517',card:'#261e21',line:'#3d3033',rose:'#f2848a',ink:'#f3eceb',mute:'#b7a9ab'},fontFamily:{sans:['Noto Sans Thai','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-bg text-ink font-sans" data-page="index.html">
+<div id="nav"></div>
+<main>
+<section class="max-w-6xl mx-auto px-5 py-16 grid md:grid-cols-2 gap-10 items-center">
+<div class="order-2 md:order-1">
+<p class="text-rose mb-3">Portfolio สำหรับยื่นสมัคร TCAS รอบ Portfolio</p>
+<h1 class="text-4xl md:text-5xl font-bold leading-tight mb-5">สวัสดีครับ ผมธนัช อุ่นทินกร</h1>
+<p class="text-mute leading-relaxed mb-3">นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+<p class="mb-8 leading-relaxed">เป้าหมาย: <b class="text-rose">คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</b> <!-- แก้คณะ/สาขาเป้าหมายตรงนี้ --></p>
+<div class="flex flex-wrap gap-3"><a href="projects.html" class="inline-block px-5 py-2.5 rounded-lg font-semibold bg-rose text-bg hover:opacity-90">ดูผลงานของผม</a><a href="contact.html" class="inline-block px-5 py-2.5 rounded-lg font-semibold border border-rose text-rose hover:bg-rose hover:text-bg">ติดต่อผม</a></div>
+</div>
+<div class="order-1 md:order-2"><!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/99244_0.jpg -->
+<img src="image/99244_0.jpg" alt="รูปโปรไฟล์ธนัช" class="w-full max-w-sm mx-auto aspect-square object-cover rounded-2xl border-2 border-rose" loading="lazy" ></div>
+</section>
+<section class="max-w-6xl mx-auto px-5 pb-20">
+<div class="flex justify-between items-end mb-6"><h2 class="text-2xl font-bold">ผลงานเด่น</h2><a href="projects.html" class="text-rose hover:underline">ดูผลงานทั้งหมด</a></div>
+<div class="grid md:grid-cols-3 gap-6"><article class="bg-card border border-line rounded-xl overflow-hidden"><!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: ระบบตรวจวัดคุณภาพน้ำอัจฉริยะ: images/project1.jpg -->
+<img src="image/99245_0.jpg" alt="ระบบตรวจวัดคุณภาพน้ำอัจฉริยะ" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-5"><h3 class="font-semibold mb-2">กินตี๋น้อย&nbsp;</h3>
+  <p class="text-mute text-sm line-clamp-2">โครงงานวิทยาศาสตร์ใช้เซนเซอร์และไมโครคอนโทรลเลอร์ตรวจวัดค่า pH และความขุ่นของน้ำในโรงเรียน แสดงผลผ่านหน้าเว็บแบบเรียลไทม์ ได้รางวัลชนะเลิศระดับโรงเรียน</p></div></article><article class="bg-card border border-line rounded-xl overflow-hidden"><!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: แอปจัดการเวลาอ่านหนังสือ: images/project2.jpg -->
+<img src="image/99246_0.jpg" alt="แอปจัดการเวลาอ่านหนังสือ" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-5"><h3 class="font-semibold mb-2">ช่วยจัดงานจริยะธรรม&nbsp;</h3>
+  <p class="text-mute text-sm line-clamp-2">เว็บแอปช่วยวางตารางอ่านหนังสือและจับเวลาแบบ Pomodoro พัฒนาด้วย HTML, CSS และ JavaScript มีเพื่อนในห้องใช้งานจริงมากกว่า 30 คน</p></div></article><article class="bg-card border border-line rounded-xl overflow-hidden"><!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: โครงการจิตอาสาสอนน้องโค้ดดิ้ง: images/project5.jpg -->
+<img src="image/99247_0.jpg" alt="โครงการจิตอาสาสอนน้องโค้ดดิ้ง" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-5"><h3 class="font-semibold mb-2">เรียน&nbsp;</h3>
+  <p class="text-mute text-sm line-clamp-2">จัดกิจกรรมสอนเขียนโปรแกรมเบื้องต้นด้วย Scratch ให้นักเรียนระดับประถม ดูแลทีมงาน 8 คน และออกแบบใบงานเอง</p></div></article></div>
+</section></main>
+<div id="foot"></div>
+<script src="common.js"></script>
+
+</body>
+</html>

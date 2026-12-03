@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | ธนัช อุ่นทินกร</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{bg:'#1a1517',card:'#261e21',line:'#3d3033',rose:'#f2848a',ink:'#f3eceb',mute:'#b7a9ab'},fontFamily:{sans:['Noto Sans Thai','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-bg text-ink font-sans" data-page="contact.html">
+<div id="nav"></div>
+<main class="max-w-6xl mx-auto px-5 py-14">
+<h1 class="text-3xl font-bold mb-8">ติดต่อผม</h1>
+<div class="grid md:grid-cols-2 gap-10">
+<section class="bg-card border border-line rounded-xl overflow-hidden p-6"><ul class="space-y-5 mb-8"><li class="flex gap-4 items-center"><span class="text-2xl">✉️</span><div><div class="text-sm text-mute">อีเมล</div><div class="font-semibold">thanat.u@example.com</div></div></li><li class="flex gap-4 items-center"><span class="text-2xl">📞</span><div><div class="text-sm text-mute">โทรศัพท์</div><div class="font-semibold">08x-xxx-xxxx</div></div></li><li class="flex gap-4 items-center"><span class="text-2xl">💬</span><div><div class="text-sm text-mute">Line</div><div class="font-semibold">@thanat.u</div></div></li><li class="flex gap-4 items-center"><span class="text-2xl">📷</span><div><div class="text-sm text-mute">Instagram</div><div class="font-semibold">@thanat.u</div></div></li></ul>
+<div class="flex gap-6"><figure><!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr_line.png -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~thanat.u" alt="QR Code Line" class="w-32 h-32 rounded-lg bg-white p-2"><figcaption class="text-sm text-mute text-center mt-2">Line</figcaption></figure><figure><!-- เปลี่ยนเป็นรูป QR Code Instagram ของคุณ: images/qr_instagram.png -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://instagram.com/thanat.u" alt="QR Code Instagram" class="w-32 h-32 rounded-lg bg-white p-2"><figcaption class="text-sm text-mute text-center mt-2">Instagram</figcaption></figure></div></section>
+<form id="cf" class="bg-card border border-line rounded-xl overflow-hidden p-6 space-y-4">
+<div><label class="block text-sm mb-1" for="n">ชื่อ</label><input id="n" required class="w-full bg-bg border border-line rounded-lg px-4 py-2.5 focus:outline-none focus:border-rose"></div>
+<div><label class="block text-sm mb-1" for="e">อีเมล</label><input id="e" type="email" required class="w-full bg-bg border border-line rounded-lg px-4 py-2.5 focus:outline-none focus:border-rose"></div>
+<div><label class="block text-sm mb-1" for="t">ข้อความ</label><textarea id="t" rows="5" required class="w-full bg-bg border border-line rounded-lg px-4 py-2.5 focus:outline-none focus:border-rose"></textarea></div>
+<button class="inline-block px-5 py-2.5 rounded-lg font-semibold bg-rose text-bg hover:opacity-90">ส่งข้อความ</button>
+<p id="ok" class="hidden text-rose">ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อมา</p></form></div></main>
+<div id="foot"></div>
+<script src="common.js"></script>
+<script>
+// ตอนนี้ฟอร์มแสดงข้อความสำเร็จเท่านั้น หากต้องการให้ส่งอีเมลจริง ให้เชื่อมกับบริการเช่น Formspree
+cf.onsubmit=e=>{e.preventDefault();ok.classList.remove('hidden');cf.reset();};
+</script>
+</body>
+</html>
